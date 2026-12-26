@@ -1,0 +1,10 @@
+[
+  {
+    "namespace": "newTabHelp",
+    "description": "Two things a page can't look up by itself: installed fonts and site icons Zen already has.",
+    "functions": [
+      { "name": "fonts", "type": "function", "async": true, "parameters": [] },
+      { "name": "icon", "type": "function", "async": true, "parameters": [{ "name": "url", "type": "string" }] }
+    ]
+  }
+]

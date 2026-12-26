@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>New Tab</title>
+    <meta name="viewport" content="width=device-width">
+    <link rel="icon" href="icon.svg">
+    <link rel="stylesheet" href="page.css">
+  </head>
+  <body>
+    <div id="wallpaper"></div>
+    <div id="dim"></div>
+
+    <main>
+      <div class="block" id="clock" data-block="clock" aria-label="Clock"><time></time></div>
+      <div class="block" id="search" data-block="search" aria-label="Search bar">
+        <form>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+          <input type="text" name="q" autocomplete="off" spellcheck="false" aria-label="Search or enter an address">
+        </form>
+      </div>
+      <nav class="block" id="sites" data-block="sites" aria-label="Sites"></nav>
+    </main>
+
+    <div class="guide" id="guide-x" hidden></div>
+    <div class="guide" id="guide-y" hidden></div>
+
+    <button id="open" type="button" title="Customize this page" aria-label="Customize this page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/></svg>
+    </button>
+
+    <aside id="panel" aria-label="Customize this page" hidden>
+      <div id="tabs" role="tablist"></div>
+      <div id="options" role="tabpanel" tabindex="-1"></div>
+      <footer>
+        <p>Drag the clock, search bar or sites to move them. Hold Alt to move without snapping.</p>
+        <button id="done" type="button" class="main">Done</button>
+      </footer>
+    </aside>
+
+    <script src="page.js"></script>
+  </body>
+</html>
